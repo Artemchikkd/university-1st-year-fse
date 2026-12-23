@@ -1,4 +1,4 @@
-AUTHOR_NAME = "Ivan Ivanov"  # Укажи своё имя для первой строки отчёта
+AUTHOR_NAME = "Блажукевич Артём"
 
 def decode_rle(seq):
     """Декодирует строку из формата RLE (например, 8A -> AAAAAAAA)."""
